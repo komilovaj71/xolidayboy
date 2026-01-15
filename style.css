@@ -1,0 +1,116 @@
+
+nav{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+.left{
+    width: 75%;
+}
+.left svg{
+    font-weight: bold;
+    font-size: 50px;
+}
+.left img{
+    margin-left: 3%;
+}
+.left input{
+    height: 40px;
+    width: 350px;
+    margin-top: 10px;
+    border: none;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+}
+.right{
+    gap: 20px;
+    margin-top: 10px;
+}
+.right a{
+    text-decoration: none;
+    padding: 10px;
+}
+#uqi{
+    color: #28a6f3;
+    font-weight: bold;
+}
+#kabinet{
+    color:#e74c3c ;
+    font-weight: bold;
+}
+
+
+
+.bosh{
+    display: flex;
+    width: 100%;
+    margin-top: 2%;
+    justify-content: space-between;
+}
+.bosh span{
+    width: 70%;
+    font-size: 40px;
+    font-weight: 100;
+}
+.bosh input{
+    height: 30px;
+    width: 12%;
+    border: none;
+    border-radius: 4px;
+    margin-top: 1%;
+    background-color: #28a6f3;
+    color: #ffff;
+}
+
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 10px;
+}
+    
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  padding: 20px;
+}
+
+.profile-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10%;
+  border: 1px solid #1e1f20;
+}
+
+.profile-info {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.profile-info h2 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.course {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.rating span {
+  font-size: 20px;
+  color: #ffcc00;
+}
+
+.rating span::before {
+  content: '⭐';
+}
